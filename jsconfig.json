@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "ES2022",
+    "moduleResolution": "node",
+    "baseUrl": ".",
+    "paths": {
+      "": ["node_modules/"]
+    },
+    "checkJs": true
+  },
+  "include": [
+    "**/*.js",
+    "eslint.config.cjs",
+    "migrations/20250430062228-add-ip-country-to-users.cjs",
+    "migrations/20251007092933-update-enum-value.cjs",
+    "migrations/20251007100751-change-enum-array-plans.cjs",
+    "migrations/20251007101657-update-llmmodels-by-plan.cjs"
+  ],
+  "exclude": ["node_modules"]
+}

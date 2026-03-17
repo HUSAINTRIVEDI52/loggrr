@@ -1,0 +1,793 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for blogie-backend/constants.js</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../prettify.css" />
+    <link rel="stylesheet" href="../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../index.html">All files</a> / <a href="index.html">blogie-backend</a> constants.js</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>1/1</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>1/1</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a>
+<a name='L227'></a><a href='#L227'>227</a>
+<a name='L228'></a><a href='#L228'>228</a>
+<a name='L229'></a><a href='#L229'>229</a>
+<a name='L230'></a><a href='#L230'>230</a>
+<a name='L231'></a><a href='#L231'>231</a>
+<a name='L232'></a><a href='#L232'>232</a>
+<a name='L233'></a><a href='#L233'>233</a>
+<a name='L234'></a><a href='#L234'>234</a>
+<a name='L235'></a><a href='#L235'>235</a>
+<a name='L236'></a><a href='#L236'>236</a>
+<a name='L237'></a><a href='#L237'>237</a></td><td class="line-coverage quiet"><span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">export const countryData = [
+  { geoID: 2004, name: "Afghanistan", countryCode: "AF" },
+  { geoID: 2008, name: "Albania", countryCode: "AL" },
+  { geoID: 2012, name: "Algeria", countryCode: "DZ" },
+  { geoID: 2016, name: "American Samoa", countryCode: "AS" },
+  { geoID: 2020, name: "Andorra", countryCode: "AD" },
+  { geoID: 2024, name: "Angola", countryCode: "AO" },
+  { geoID: 2010, name: "Antarctica", countryCode: "AQ" },
+  { geoID: 2028, name: "Antigua and Barbuda", countryCode: "AG" },
+  { geoID: 2032, name: "Argentina", countryCode: "AR" },
+  { geoID: 2051, name: "Armenia", countryCode: "AM" },
+  { geoID: 2036, name: "Australia", countryCode: "AU" },
+  { geoID: 2040, name: "Austria", countryCode: "AT" },
+  { geoID: 2031, name: "Azerbaijan", countryCode: "AZ" },
+  { geoID: 2048, name: "Bahrain", countryCode: "BH" },
+  { geoID: 2050, name: "Bangladesh", countryCode: "BD" },
+  { geoID: 2052, name: "Barbados", countryCode: "BB" },
+  { geoID: 2112, name: "Belarus", countryCode: "BY" },
+  { geoID: 2056, name: "Belgium", countryCode: "BE" },
+  { geoID: 2084, name: "Belize", countryCode: "BZ" },
+  { geoID: 2204, name: "Benin", countryCode: "BJ" },
+  { geoID: 2064, name: "Bhutan", countryCode: "BT" },
+  { geoID: 2068, name: "Bolivia", countryCode: "BO" },
+  { geoID: 2070, name: "Bosnia and Herzegovina", countryCode: "BA" },
+  { geoID: 2072, name: "Botswana", countryCode: "BW" },
+  { geoID: 2076, name: "Brazil", countryCode: "BR" },
+  { geoID: 2096, name: "Brunei", countryCode: "BN" },
+  { geoID: 2100, name: "Bulgaria", countryCode: "BG" },
+  { geoID: 2854, name: "Burkina Faso", countryCode: "BF" },
+  { geoID: 2108, name: "Burundi", countryCode: "BI" },
+  { geoID: 2116, name: "Cambodia", countryCode: "KH" },
+  { geoID: 2120, name: "Cameroon", countryCode: "CM" },
+  { geoID: 2124, name: "Canada", countryCode: "CA" },
+  { geoID: 2132, name: "Cape Verde", countryCode: "CV" },
+  { geoID: 2535, name: "Caribbean Netherlands", countryCode: "BQ" },
+  { geoID: 2140, name: "Central African Republic", countryCode: "CF" },
+  { geoID: 2148, name: "Chad", countryCode: "TD" },
+  { geoID: 2152, name: "Chile", countryCode: "CL" },
+  { geoID: 2156, name: "China", countryCode: "CN" },
+  { geoID: 2162, name: "Christmas Island", countryCode: "CX" },
+  { geoID: 2166, name: "Cocos (Keeling) Islands", countryCode: "CC" },
+  { geoID: 2170, name: "Colombia", countryCode: "CO" },
+  { geoID: 2174, name: "Comoros", countryCode: "KM" },
+  { geoID: 2184, name: "Cook Islands", countryCode: "CK" },
+  { geoID: 2188, name: "Costa Rica", countryCode: "CR" },
+  { geoID: 2384, name: "Cote d'Ivoire", countryCode: "CI" },
+  { geoID: 2191, name: "Croatia", countryCode: "HR" },
+  { geoID: 2531, name: "Curacao", countryCode: "CW" },
+  { geoID: 2196, name: "Cyprus", countryCode: "CY" },
+  { geoID: 2203, name: "Czechia", countryCode: "CZ" },
+  { geoID: 2180, name: "Democratic Republic of the Congo", countryCode: "CD" },
+  { geoID: 2208, name: "Denmark", countryCode: "DK" },
+  { geoID: 2262, name: "Djibouti", countryCode: "DJ" },
+  { geoID: 2212, name: "Dominica", countryCode: "DM" },
+  { geoID: 2214, name: "Dominican Republic", countryCode: "DO" },
+  { geoID: 2218, name: "Ecuador", countryCode: "EC" },
+  { geoID: 2818, name: "Egypt", countryCode: "EG" },
+  { geoID: 2222, name: "El Salvador", countryCode: "SV" },
+  { geoID: 2226, name: "Equatorial Guinea", countryCode: "GQ" },
+  { geoID: 2232, name: "Eritrea", countryCode: "ER" },
+  { geoID: 2233, name: "Estonia", countryCode: "EE" },
+  { geoID: 2748, name: "Eswatini", countryCode: "SZ" },
+  { geoID: 2231, name: "Ethiopia", countryCode: "ET" },
+  { geoID: 2583, name: "Federated States of Micronesia", countryCode: "FM" },
+  { geoID: 2242, name: "Fiji", countryCode: "FJ" },
+  { geoID: 2246, name: "Finland", countryCode: "FI" },
+  { geoID: 2250, name: "France", countryCode: "FR" },
+  { geoID: 2258, name: "French Polynesia", countryCode: "PF" },
+  {
+    geoID: 2260,
+    name: "French Southern and Antarctic Lands",
+    countryCode: "TF",
+  },
+  { geoID: 2266, name: "Gabon", countryCode: "GA" },
+  { geoID: 2268, name: "Georgia", countryCode: "GE" },
+  { geoID: 2276, name: "Germany", countryCode: "DE" },
+  { geoID: 2288, name: "Ghana", countryCode: "GH" },
+  { geoID: 2300, name: "Greece", countryCode: "GR" },
+  { geoID: 2308, name: "Grenada", countryCode: "GD" },
+  { geoID: 2316, name: "Guam", countryCode: "GU" },
+  { geoID: 2320, name: "Guatemala", countryCode: "GT" },
+  { geoID: 2831, name: "Guernsey", countryCode: "GG" },
+  { geoID: 2324, name: "Guinea", countryCode: "GN" },
+  { geoID: 2624, name: "Guinea-Bissau", countryCode: "GW" },
+  { geoID: 2328, name: "Guyana", countryCode: "GY" },
+  { geoID: 2332, name: "Haiti", countryCode: "HT" },
+  { geoID: 2334, name: "Heard Island and McDonald Islands", countryCode: "HM" },
+  { geoID: 2340, name: "Honduras", countryCode: "HN" },
+  { geoID: 2348, name: "Hungary", countryCode: "HU" },
+  { geoID: 2352, name: "Iceland", countryCode: "IS" },
+  { geoID: 2356, name: "India", countryCode: "IN" },
+  { geoID: 2360, name: "Indonesia", countryCode: "ID" },
+  { geoID: 2368, name: "Iraq", countryCode: "IQ" },
+  { geoID: 2372, name: "Ireland", countryCode: "IE" },
+  { geoID: 2376, name: "Israel", countryCode: "IL" },
+  { geoID: 2380, name: "Italy", countryCode: "IT" },
+  { geoID: 2388, name: "Jamaica", countryCode: "JM" },
+  { geoID: 2392, name: "Japan", countryCode: "JP" },
+  { geoID: 2832, name: "Jersey", countryCode: "JE" },
+  { geoID: 2400, name: "Jordan", countryCode: "JO" },
+  { geoID: 2398, name: "Kazakhstan", countryCode: "KZ" },
+  { geoID: 2404, name: "Kenya", countryCode: "KE" },
+  { geoID: 2296, name: "Kiribati", countryCode: "KI" },
+  { geoID: 2414, name: "Kuwait", countryCode: "KW" },
+  { geoID: 2417, name: "Kyrgyzstan", countryCode: "KG" },
+  { geoID: 2418, name: "Laos", countryCode: "LA" },
+  { geoID: 2428, name: "Latvia", countryCode: "LV" },
+  { geoID: 2422, name: "Lebanon", countryCode: "LB" },
+  { geoID: 2426, name: "Lesotho", countryCode: "LS" },
+  { geoID: 2430, name: "Liberia", countryCode: "LR" },
+  { geoID: 2434, name: "Libya", countryCode: "LY" },
+  { geoID: 2438, name: "Liechtenstein", countryCode: "LI" },
+  { geoID: 2440, name: "Lithuania", countryCode: "LT" },
+  { geoID: 2442, name: "Luxembourg", countryCode: "LU" },
+  { geoID: 2450, name: "Madagascar", countryCode: "MG" },
+  { geoID: 2454, name: "Malawi", countryCode: "MW" },
+  { geoID: 2458, name: "Malaysia", countryCode: "MY" },
+  { geoID: 2462, name: "Maldives", countryCode: "MV" },
+  { geoID: 2466, name: "Mali", countryCode: "ML" },
+  { geoID: 2470, name: "Malta", countryCode: "MT" },
+  { geoID: 2584, name: "Marshall Islands", countryCode: "MH" },
+  { geoID: 2478, name: "Mauritania", countryCode: "MR" },
+  { geoID: 2480, name: "Mauritius", countryCode: "MU" },
+  { geoID: 2484, name: "Mexico", countryCode: "MX" },
+  { geoID: 2498, name: "Moldova", countryCode: "MD" },
+  { geoID: 2492, name: "Monaco", countryCode: "MC" },
+  { geoID: 2496, name: "Mongolia", countryCode: "MN" },
+  { geoID: 2499, name: "Montenegro", countryCode: "ME" },
+  { geoID: 2504, name: "Morocco", countryCode: "MA" },
+  { geoID: 2508, name: "Mozambique", countryCode: "MZ" },
+  { geoID: 2104, name: "Myanmar (Burma)", countryCode: "MM" },
+  { geoID: 2516, name: "Namibia", countryCode: "NA" },
+  { geoID: 2520, name: "Nauru", countryCode: "NR" },
+  { geoID: 2524, name: "Nepal", countryCode: "NP" },
+  { geoID: 2528, name: "Netherlands", countryCode: "NL" },
+  { geoID: 2540, name: "New Caledonia", countryCode: "NC" },
+  { geoID: 2554, name: "New Zealand", countryCode: "NZ" },
+  { geoID: 2558, name: "Nicaragua", countryCode: "NI" },
+  { geoID: 2562, name: "Niger", countryCode: "NE" },
+  { geoID: 2566, name: "Nigeria", countryCode: "NG" },
+  { geoID: 2570, name: "Niue", countryCode: "NU" },
+  { geoID: 2574, name: "Norfolk Island", countryCode: "NF" },
+  { geoID: 2807, name: "North Macedonia", countryCode: "MK" },
+  { geoID: 2580, name: "Northern Mariana Islands", countryCode: "MP" },
+  { geoID: 2578, name: "Norway", countryCode: "NO" },
+  { geoID: 2512, name: "Oman", countryCode: "OM" },
+  { geoID: 2586, name: "Pakistan", countryCode: "PK" },
+  { geoID: 2585, name: "Palau", countryCode: "PW" },
+  { geoID: 2591, name: "Panama", countryCode: "PA" },
+  { geoID: 2598, name: "Papua New Guinea", countryCode: "PG" },
+  { geoID: 2600, name: "Paraguay", countryCode: "PY" },
+  { geoID: 2604, name: "Peru", countryCode: "PE" },
+  { geoID: 2608, name: "Philippines", countryCode: "PH" },
+  { geoID: 2612, name: "Pitcairn Islands", countryCode: "PN" },
+  { geoID: 2616, name: "Poland", countryCode: "PL" },
+  { geoID: 2620, name: "Portugal", countryCode: "PT" },
+  { geoID: 2634, name: "Qatar", countryCode: "QA" },
+  { geoID: 2178, name: "Republic of the Congo", countryCode: "CG" },
+  { geoID: 2642, name: "Romania", countryCode: "RO" },
+  { geoID: 2643, name: "Russia", countryCode: "RU" },
+  { geoID: 2646, name: "Rwanda", countryCode: "RW" },
+  { geoID: 2652, name: "Saint Barthelemy", countryCode: "BL" },
+  {
+    geoID: 2654,
+    name: "Saint Helena, Ascension and Tristan da Cunha",
+    countryCode: "SH",
+  },
+  { geoID: 2659, name: "Saint Kitts and Nevis", countryCode: "KN" },
+  { geoID: 2662, name: "Saint Lucia", countryCode: "LC" },
+  { geoID: 2663, name: "Saint Martin", countryCode: "MF" },
+  { geoID: 2666, name: "Saint Pierre and Miquelon", countryCode: "PM" },
+  { geoID: 2670, name: "Saint Vincent and the Grenadines", countryCode: "VC" },
+  { geoID: 2882, name: "Samoa", countryCode: "WS" },
+  { geoID: 2674, name: "San Marino", countryCode: "SM" },
+  { geoID: 2678, name: "Sao Tome and Principe", countryCode: "ST" },
+  { geoID: 2682, name: "Saudi Arabia", countryCode: "SA" },
+  { geoID: 2686, name: "Senegal", countryCode: "SN" },
+  { geoID: 2688, name: "Serbia", countryCode: "RS" },
+  { geoID: 2690, name: "Seychelles", countryCode: "SC" },
+  { geoID: 2694, name: "Sierra Leone", countryCode: "SL" },
+  { geoID: 2702, name: "Singapore", countryCode: "SG" },
+  { geoID: 2534, name: "Sint Maarten", countryCode: "SX" },
+  { geoID: 2703, name: "Slovakia", countryCode: "SK" },
+  { geoID: 2705, name: "Slovenia", countryCode: "SI" },
+  { geoID: 2090, name: "Solomon Islands", countryCode: "SB" },
+  { geoID: 2706, name: "Somalia", countryCode: "SO" },
+  { geoID: 2710, name: "South Africa", countryCode: "ZA" },
+  {
+    geoID: 2239,
+    name: "South Georgia and the South Sandwich Islands",
+    countryCode: "GS",
+  },
+  { geoID: 2410, name: "South Korea", countryCode: "KR" },
+  { geoID: 2728, name: "South Sudan", countryCode: "SS" },
+  { geoID: 2724, name: "Spain", countryCode: "ES" },
+  { geoID: 2144, name: "Sri Lanka", countryCode: "LK" },
+  { geoID: 2736, name: "Sudan", countryCode: "SD" },
+  { geoID: 2740, name: "Suriname", countryCode: "SR" },
+  { geoID: 2752, name: "Sweden", countryCode: "SE" },
+  { geoID: 2756, name: "Switzerland", countryCode: "CH" },
+  { geoID: 2158, name: "Taiwan", countryCode: "TW" },
+  { geoID: 2762, name: "Tajikistan", countryCode: "TJ" },
+  { geoID: 2834, name: "Tanzania", countryCode: "TZ" },
+  { geoID: 2764, name: "Thailand", countryCode: "TH" },
+  { geoID: 2044, name: "The Bahamas", countryCode: "BS" },
+  { geoID: 2270, name: "The Gambia", countryCode: "GM" },
+  { geoID: 2626, name: "Timor-Leste", countryCode: "TL" },
+  { geoID: 2768, name: "Togo", countryCode: "TG" },
+  { geoID: 2772, name: "Tokelau", countryCode: "TK" },
+  { geoID: 2776, name: "Tonga", countryCode: "TO" },
+  { geoID: 2780, name: "Trinidad and Tobago", countryCode: "TT" },
+  { geoID: 2788, name: "Tunisia", countryCode: "TN" },
+  { geoID: 2792, name: "Turkey", countryCode: "TR" },
+  { geoID: 2795, name: "Turkmenistan", countryCode: "TM" },
+  { geoID: 2798, name: "Tuvalu", countryCode: "TV" },
+  { geoID: 2800, name: "Uganda", countryCode: "UG" },
+  { geoID: 2804, name: "Ukraine", countryCode: "UA" },
+  { geoID: 2784, name: "United Arab Emirates", countryCode: "AE" },
+  { geoID: 2826, name: "United Kingdom", countryCode: "GB" },
+  { geoID: 2840, name: "United States", countryCode: "US" },
+  {
+    geoID: 2581,
+    name: "United States Minor Outlying Islands",
+    countryCode: "UM",
+  },
+  { geoID: 2858, name: "Uruguay", countryCode: "UY" },
+  { geoID: 2860, name: "Uzbekistan", countryCode: "UZ" },
+  { geoID: 2548, name: "Vanuatu", countryCode: "VU" },
+  { geoID: 2336, name: "Vatican City", countryCode: "VA" },
+  { geoID: 2862, name: "Venezuela", countryCode: "VE" },
+  { geoID: 2704, name: "Vietnam", countryCode: "VN" },
+  { geoID: 2876, name: "Wallis and Futuna", countryCode: "WF" },
+  { geoID: 2887, name: "Yemen", countryCode: "YE" },
+  { geoID: 2894, name: "Zambia", countryCode: "ZM" },
+  { geoID: 2716, name: "Zimbabwe", countryCode: "ZW" },
+];
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2024-07-08T09:29:14.740Z
+            </div>
+        <script src="../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../sorter.js"></script>
+        <script src="../block-navigation.js"></script>
+    </body>
+</html>
+    
