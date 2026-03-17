@@ -5,14 +5,15 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --detectOpenHandles --verbose",
-    "start": "cross-env NODE_ENV=production nodemon index.js",
+    "test": "npx --no-install cs-setup check-hooks 2>/dev/null || true && node --experimental-vm-modules node_modules/jest/bin/jest.js --detectOpenHandles --verbose",
+    "start": "npx --no-install cs-setup check-hooks 2>/dev/null || true && cross-env NODE_ENV=production nodemon index.js",
     "dev": "cross-env NODE_ENV=development nodemon index.js",
     "coverage": "npm test -- --coverage",
     "migrate": "npx sequelize-cli db:migrate --config config/config.cjs",
     "seed-plans": "npx sequelize-cli db:seed --seed ./seeders/20241220071249-seed-plans.cjs --config config/config.cjs",
     "seed-addOns": "npx sequelize-cli db:seed --seed ./seeders/20250121045609-add-ons.cjs --config config/config.cjs",
-    "seed-zohoCreds": "npx sequelize-cli db:seed --seed ./seeders/20250123060936-seed-zoho-creds --config config/config.cjs"
+    "seed-zohoCreds": "npx sequelize-cli db:seed --seed ./seeders/20250123060936-seed-zoho-creds --config config/config.cjs",
+    "prepare": "husky || true"
   },
   "nodemonConfig": {
     "ignore": [
@@ -37,6 +38,7 @@
     "body-parser": "^1.20.2",
     "cors": "^2.8.5",
     "crypto-js": "^4.2.0",
+    "cs-setup": "file:../new/Latest-husky-package",
     "discord-error-logger": "^1.0.2",
     "dotenv": "^16.4.5",
     "express": "^4.19.2",
